@@ -17,7 +17,7 @@ nav {
     
     animation: change_nav_color ease-out forwards;
     animation-timeline: scroll();
-    animation-range: 20px 300px;
+    animation-range: 20px 100px;
 }
 
 @keyframes change_nav_color {
@@ -57,10 +57,6 @@ nav {
     text-decoration: none;
     font-size: 24px;
     font-family: "Open Sans", sans-serif;
-    
-    animation: change_right_links_border_color ease-out forwards;
-    animation-timeline: scroll();
-    animation-range: 20px 150px;
 }
 
 footer {
