@@ -63,7 +63,6 @@ nav {
     animation-range: 20px 150px;
 }
 
-/* --- Shared Footer Styles --- */
 footer {
     width: 100%;
     background-color: #201E1F;
@@ -103,4 +102,60 @@ footer {
 
 .back_to_top:hover {
     color: #CEE73F;
+}
+
+@media (max-width: 900px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 14px 4%;
+    }
+
+    .left_links {
+        flex-wrap: wrap;
+        gap: 8px 14px;
+    }
+
+    .left_links a,
+    .right_links a {
+        font-size: 14px;
+    }
+
+    .right_links a {
+        padding: 6px 14px;
+    }
+
+    .footer_info p,
+    .back_to_top {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 14px;
+        padding: 16px 4%;
+    }
+
+    .left_links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        width: 100%;
+    }
+
+    .right_links {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .right_links a {
+        margin-left: 0;
+        display: inline-block;
+    }
 }
