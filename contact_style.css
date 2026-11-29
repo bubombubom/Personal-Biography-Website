@@ -82,7 +82,6 @@ body {
     cursor: pointer;
 }
 
-/* Inverse Triangle Social Layout (Vertically Centered) */
 .socials {
     display: flex;
     flex-wrap: wrap;

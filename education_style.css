@@ -1,7 +1,6 @@
 body {
     background-color: #F3F0EB;
     font-family: "Open Sans", sans-serif;
-    color: #201E1F;
 }
 
 .education_container {
@@ -9,7 +8,6 @@ body {
     margin: 80px auto 150px auto;
 }
 
-/* Main H1 Heading matching your other pages */
 .header_title h1 {
     margin: 0 0 60px 0;
     font-size: 96px;
@@ -23,7 +21,6 @@ body {
     text-shadow: 5px 0 #685BC7;
 }
 
-/* Timeline Layout */
 .timeline {
     position: relative;
     width: 100%;
@@ -40,16 +37,14 @@ body {
     padding-bottom: 0;
 }
 
-/* Center Node & Dotted Line */
 .timeline_center {
     display: flex;
     align-items: flex-start;
-    padding-top: 35px; /* Aligns circle vertically with the 96px year heading */
+    padding-top: 35px;
     position: relative;
     z-index: 2;
 }
 
-/* Connects center of each circle directly to the center of the next circle */
 .timeline_row:not(.last_row) .timeline_center::before {
     content: "";
     position: absolute;
@@ -64,12 +59,12 @@ body {
 
 .timeline_row.right .timeline_center {
     justify-content: flex-start;
-    padding-left: 93px; /* Centers the 34px circle on the 50% line */
+    padding-left: 93px; 
 }
 
 .timeline_row.left .timeline_center {
     justify-content: flex-end;
-    padding-right: 93px; /* Centers the 34px circle on the 50% line */
+    padding-right: 93px; 
 }
 
 .circle {
@@ -92,11 +87,10 @@ body {
     background-color: #CE52A9;
 }
 
-/* Dotted Connector with Small End Dot */
 .connector {
     width: 90px;
     border-top: 2px dashed #201E1F;
-    margin-top: 16px; /* Aligns dotted line with the center of the 34px circle */
+    margin-top: 16px; 
     position: relative;
 }
 
@@ -122,7 +116,6 @@ body {
     border-radius: 50%;
 }
 
-/* Text Alignment for Left & Right Columns */
 .timeline_row.right .timeline_content {
     text-align: right;
 }
@@ -131,7 +124,6 @@ body {
     text-align: left;
 }
 
-/* Years & Headings (96px) */
 .timeline_content h2 {
     margin: 0 0 20px 0;
     font-size: 96px;
@@ -140,7 +132,6 @@ body {
     color: #201E1F;
 }
 
-/* Smaller Details (24px) */
 .timeline_content p {
     font-size: 24px;
     line-height: 1.4;
@@ -148,7 +139,6 @@ body {
     color: #201E1F;
 }
 
-/* Google Street View Embed Boxes */
 .map_embed {
     width: 100%;
     height: 500px;
@@ -163,5 +153,69 @@ body {
     width: 100%;
     height: 100%;
     border: 0;
+    display: block;
+}
+
+/* --- Achievements Section --- */
+.achievements_section {
+    width: 100%;
+    padding: 90px 0 160px 0;
+    background-color: #F3F0EB;
+    color: #201E1F;
+}
+
+.achievements_container {
+    width: 82%;
+    margin: 0 auto;
+}
+
+.achievements_container h2 {
+    margin: 0 0 90px 0;
+    font-size: 96px;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    line-height: 1.1;
+    text-align: center;
+}
+
+.achievements_container h2 span {
+    color: #CE52A9;
+    -webkit-text-stroke: 2px #201E1F;
+    text-shadow: 5px 0 #685BC7;
+}
+
+.achievements_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: start;
+}
+
+.achievement_column ul {
+    margin: 0 0 40px 0;
+    padding-left: 30px;
+}
+
+.achievement_column li {
+    font-size: 24px;
+    line-height: 1.5;
+    color: #201E1F;
+    max-width: 100%;
+}
+
+.achievement_image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background-color: #D8D8D8;
+    border: 2px solid #201E1F;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.achievement_image img,
+.achievement_image video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     display: block;
 }
