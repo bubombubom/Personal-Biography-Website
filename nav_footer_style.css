@@ -4,6 +4,21 @@
     box-sizing: border-box;
 }
 
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
 nav {
     display: flex;
     align-items: center;
@@ -61,6 +76,7 @@ nav {
 
 footer {
     width: 100%;
+    margin-top: auto;
     background-color: #201E1F;
     color: #F3F0EB;
     padding: 45px 6%;
