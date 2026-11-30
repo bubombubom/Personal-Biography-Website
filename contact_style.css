@@ -113,7 +113,7 @@ body {
     border: none;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
     .contact_section {
         width: 92%;
         margin: 24px auto 40px auto;
@@ -130,13 +130,14 @@ body {
     }
 
     .form_area h1 {
-        font-size: 30px;
+        font-size: 44px;
         text-align: center;
         margin-bottom: 16px;
     }
 
     .form_area h1 span {
-        -webkit-text-stroke: 1px #201E1F;
+        -webkit-text-stroke: 1.5px #201E1F;
+        text-shadow: none;
     }
 
     .form_area input,
@@ -172,7 +173,7 @@ body {
     }
 
     .form_area h1 {
-        font-size: 30px;
+        font-size: 34px;
         line-height: 1.2;
     }
 

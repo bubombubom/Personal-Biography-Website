@@ -28,7 +28,7 @@ body {
 .text_content h1 span {
     color: #F3F0EB;
     -webkit-text-stroke: 2px #201E1F;
-    text-shadow: 5px 0 #CE52A9;
+    text-shadow: 3px 0 #3e5261;
 }
 
 .text_content p {
@@ -89,7 +89,7 @@ body {
 .hobbies_container h2 span {
     color: #CE52A9;
     -webkit-text-stroke: 2px #201E1F;
-    text-shadow: 5px 0 #685BC7;
+    text-shadow: 3px 0 #3e5261;
 }
 
 .hobbies_intro {
@@ -162,7 +162,7 @@ body {
 .what_i_do_container h2 span {
     color: #CE52A9;
     -webkit-text-stroke: 2px #201E1F;
-    text-shadow: 5px 0 #685BC7;
+    text-shadow: 3px 0 #3e5261;
 }
 
 .what_i_do_text {
@@ -254,7 +254,7 @@ body {
     text-align: center;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1100px) {
     .introduction {
         grid-template-columns: 1fr;
         gap: 24px;
@@ -287,19 +287,15 @@ body {
     .text_content h1,
     .hobbies_container h2,
     .what_i_do_container h2 {
-        font-size: 24px;
+        font-size: 42px;
         text-align: center;
     }
 
-    .text_content h1 span {
-        -webkit-text-stroke: 1px #201E1F;
-        text-shadow: 2px 0 #CE52A9;
-    }
-
+    .text_content h1 span,
     .hobbies_container h2 span,
     .what_i_do_container h2 span {
-        -webkit-text-stroke: 1px #201E1F;
-        text-shadow: 2px 0 #685BC7;
+        -webkit-text-stroke: 1.5px #201E1F;
+        text-shadow: none;
     }
 
     .text_content p {
@@ -383,7 +379,7 @@ body {
     .text_content h1,
     .hobbies_container h2,
     .what_i_do_container h2 {
-        font-size: 24px;
+        font-size: 32px;
         line-height: 1.2;
     }
 
